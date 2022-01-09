@@ -15,10 +15,9 @@ Just use the StopTimer command.
 # Resetting a Timer
 Just use the ResetTimer command.
  
-# Responding to when a Timer Starts, Stops or Resets
-You use the TimerStarted, TimerStopped, and TimerReset EventHandlers.
+# Responding to when a Timer Starts, Stops, Countdown-Endings or Resets
+You use the TimerStarted, TimerStopped, TimerCountdownEnded and TimerReset EventHandlers.
  
 # Seeing this All in Action
 Check out the CountupTimers and CountdownTimers demo scenes. Pay special attention to the Logic flowcharts and their blocks.
  
-
